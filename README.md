@@ -5,8 +5,8 @@ Welcome to my GitHub profile! I'm a web developer with a passion for learning ne
 ## 🔭 I’m currently working on ...
 - **[Karisma Tenda](https://www.karismatenda.my.id):** Developing the frontend for a tent rental website offering a range of products and event packages.
 - **[Karisma Tenda POS Dashboard](https://dashboard.karismatenda.my.id):** Building the backend management system for Karisma Tenda, including inventory tracking and sales reporting.
-- **[BKBlog](https://github.com/belankus/BKBlog):** An open-source blog project with the production version available at [blog.bellawan.my.id](https://blog.bellawan.my.id).
-- **[Portfolio Website](https://bellawan.my.id):** My personal portfolio website showcasing my projects and skills.
+- **[BKBlog](https://github.com/belankus/BKBlog):** An open-source blog project with the production version available at [blog.bellawan.id](https://blog.bellawan.id).
+- **[Portfolio Website](https://bellawan.id):** My personal portfolio website showcasing my projects and skills.
 - **[Spill Spoil](https://spillspoil.vercel.app):** A social media application currently under active development, focused on sharing text and links between devices.
 - **[MailTemp](https://mailtemp.my.id):** Disposable email inbox, auto-expires in 1 hour.
 
@@ -32,9 +32,9 @@ Welcome to my GitHub profile! I'm a web developer with a passion for learning ne
 - **Python for Machine Learning and AI:** I’m starting to delve into Python with a focus on machine learning, data analysis, and AI. I can share my learning journey and resources that I find helpful.
 
 ## 📫 How to reach me:
-- **Email:** You can contact me via email at [me@bellawan.my.id](mailto:me@bellawan.my.id) or [belankus@gmail.com](mailto:belankus@gmail.com).
+- **Email:** You can contact me via email at [me@bellawan.id](mailto:me@bellawan.id) or [belankus@gmail.com](mailto:belankus@gmail.com).
 - **LinkedIn:** Connect with me on [LinkedIn](https://linkedin.com/in/bellawankusuma).
-- **Website:** Visit my personal website at [bellawan.my.id](https://bellawan.my.id).
+- **Website:** Visit my personal website at [bellawan.id](https://bellawan.id).
 - **Instagram:** Follow me on Instagram [@belankus](https://instagram.com/belankus).
 
 
